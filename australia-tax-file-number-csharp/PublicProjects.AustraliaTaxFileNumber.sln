@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.AustraliaTaxFileNumber", "src\PublicProjects.AustraliaTaxFileNumber\PublicProjects.AustraliaTaxFileNumber.csproj", "{6A8EED5A-292B-5C93-ACF1-650A1349703C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.AustraliaTaxFileNumber.Tests", "tests\PublicProjects.AustraliaTaxFileNumber.Tests\PublicProjects.AustraliaTaxFileNumber.Tests.csproj", "{0B42FCAE-E1CC-5DE1-BF78-53A6E5F4E8AB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6A8EED5A-292B-5C93-ACF1-650A1349703C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6A8EED5A-292B-5C93-ACF1-650A1349703C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6A8EED5A-292B-5C93-ACF1-650A1349703C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6A8EED5A-292B-5C93-ACF1-650A1349703C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0B42FCAE-E1CC-5DE1-BF78-53A6E5F4E8AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0B42FCAE-E1CC-5DE1-BF78-53A6E5F4E8AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0B42FCAE-E1CC-5DE1-BF78-53A6E5F4E8AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0B42FCAE-E1CC-5DE1-BF78-53A6E5F4E8AB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {927436C1-966C-5F4D-AED5-B3CE0B149DEE}
+	EndGlobalSection
+EndGlobal
