@@ -1,0 +1,32 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "australia-tax-file-number"
+crate = "australia-tax-file-number"
+owner_team = "publicprojects-io/australia-tax-file-number-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["123 456 782", "ok"],
+    ["123 456 783", "checksum"],
+    ["123 456 78", "length"],
+    ["123 456 78x", "characters"],
+]
+
+[country]
+name = "Australia"
+name_en = "Australia"
+iso = "AU"
+
+[identifier]
+name = "Tax File Number (TFN)"
+name_en = "Tax File Number (TFN)"
+reference_title = "Tax file number"
+reference_url = "https://en.wikipedia.org/wiki/Tax_file_number"
+description = "Nine digits, written 123 456 782 (older numbers have eight). The digits are multiplied by the weights 1,4,3,7,5,8,6,9,10 and summed, and the sum must be a multiple of 11."
+where_found = "Shown on the Australian Taxation Office notice of assessment, payment summaries and superannuation statements; not printed on a card."
+format = "Nine digits, written 123 456 782 (older numbers have eight). The digits are multiplied by the weights 1,4,3,7,5,8,6,9,10 and summed, and the sum must be a multiple of 11."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateAustraliaTaxFileNumber"
