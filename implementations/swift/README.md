@@ -34,7 +34,7 @@ Swift Package Manager, in `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/publicprojects-io/australia-tax-file-number.git", from: "0.1.0"),
+    .package(url: "https://github.com/publicprojects-io/australia-tax-file-number.git", from: "0.1.1"),
 ],
 targets: [
     .target(name: "MyApp", dependencies: [

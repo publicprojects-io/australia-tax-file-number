@@ -1,6 +1,6 @@
 .{
     .name = .australia_tax_file_number,
-    .version = "0.1.0",
+    .version = "0.1.1",
     .fingerprint = 0x19c7e3a7517e4c5a, // Changing this has security and trust implications.
     .minimum_zig_version = "0.17.1",
     .dependencies = .{},

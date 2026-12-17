@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Tax File Number (TFN) (Australia)"
 identifier: australia-tax-file-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -155,5 +155,5 @@ function weighted_sum(digits, weights):
 
 ## Source
 
-The reference implementation is section `australia-tax-file-number` of `generator/defs/australia-tax-file-number/defs/rust.rs` in the Rust
+The reference implementation is section `australia-tax-file-number` of `australia-tax-file-number/defs/rust.rs` in the Rust
 generator, emitted as the crate [`australia-tax-file-number`](https://github.com/publicprojects-io/australia-tax-file-number/tree/main/implementations/rust).

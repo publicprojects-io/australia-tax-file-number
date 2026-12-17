@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "publicprojects-australia-tax-file-number"
-version = "0.1.0"
+version = "0.1.1"
 description = "Validate the Tax File Number (TFN) of Australia: format, embedded date and check digit where published."
 readme = "README.md"
 requires-python = ">=3.10"

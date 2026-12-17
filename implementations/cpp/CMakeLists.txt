@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(australia_tax_file_number
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Tax File Number (TFN) of Australia"
   HOMEPAGE_URL "https://github.com/publicprojects-io/australia-tax-file-number/tree/main/implementations/cpp"
   LANGUAGES CXX)

@@ -1,7 +1,7 @@
 ---
 title: "australia-tax-file-number-with-specifications"
 identifier: australia-tax-file-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Specification: Tax File Number (TFN) (Australia)"
 identifier: australia-tax-file-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Tax File Number (TFN) |
 | Country | Australia, ISO 3166 code `AU` |
 | Slug | `australia-tax-file-number` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`australia-tax-file-number`](https://github.com/publicprojects-io/australia-tax-file-number/tree/main/implementations/rust) (Rust) |
 
